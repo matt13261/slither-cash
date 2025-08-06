@@ -1,0 +1,144 @@
+name: slither_cash
+description: Jeu de compétition à argent réel inspiré de Slither.io
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # État et gestion des données
+  provider: ^6.1.1
+  get: ^4.6.6
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Réseau et API
+  http: ^1.1.0
+  dio: ^5.3.2
+  socket_io_client: ^2.0.3+1
+  web_socket_channel: ^2.4.0
+
+  # Interface utilisateur
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  shimmer: ^3.0.0
+  lottie: ^2.7.0
+
+  # Animation et graphiques
+  flutter_animate: ^4.2.0+1
+  rive: ^0.12.4
+  fl_chart: ^0.65.0
+
+  # Jeu et rendu
+  flame: ^1.14.0
+  flame_audio: ^2.4.0
+  flame_tiled: ^1.18.3
+
+  # Sécurité et authentification
+  crypto: ^3.0.3
+  jwt_decoder: ^2.0.1
+  local_auth: ^2.1.7
+  biometric_storage: ^4.1.1
+
+  # Paiements
+  stripe_platform_interface: ^8.0.0
+  stripe_android: ^8.0.0
+  stripe_ios: ^8.0.0
+
+  # Utilitaires
+  intl: ^0.18.1
+  url_launcher: ^6.2.1
+  package_info_plus: ^4.2.0
+  device_info_plus: ^9.1.1
+  permission_handler: ^11.0.1
+  connectivity_plus: ^5.0.2
+
+  # Notifications
+  firebase_messaging: ^14.7.10
+  firebase_core: ^2.24.2
+
+  # Analytics et monitoring
+  firebase_analytics: ^10.7.4
+  sentry_flutter: ^7.12.1
+
+  # Tests
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.7
+  hive_generator: ^2.0.1
+  mockito: ^5.4.4
+  flutter_gen_runner: ^5.4.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/sounds/
+    - assets/icons/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+
+  # Configuration pour les icônes
+  # flutter_icons:
+  #   android: "launcher_icon"
+  #   ios: true
+  #   image_path: "assets/icons/app_icon.png"
+  #   min_sdk_android: 21
+  #   web:
+  #     generate: true
+  #     image_path: "assets/icons/app_icon.png"
+  #     background_color: "#hexcode"
+  #     theme_color: "#hexcode"
+
+# Configuration pour le build
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
+    background_color: "#1a1a1a"
+    theme_color: "#00ff88"
+
+# Configuration pour les métadonnées
+flutter_native_splash:
+  color: "#1a1a1a"
+  image: assets/icons/splash_icon.png
+  branding: assets/icons/branding.png
+  color_dark: "#1a1a1a"
+  image_dark: assets/icons/splash_icon.png
+  branding_dark: assets/icons/branding.png
+
+  android_12:
+    image: assets/icons/splash_icon.png
+    icon_background_color: "#1a1a1a"
+    image_dark: assets/icons/splash_icon.png
+    icon_background_color_dark: "#1a1a1a"
+
+  web: false
